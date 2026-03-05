@@ -1,0 +1,17 @@
+<h2>Johto Gym Leaders</h2>
+
+<p>{{ message() }}</p>
+
+@for (leader of leaders; track leader.name) {
+  <app-gym-leader-card
+    [name]="leader.name"
+    [age]="leader.age"
+    [location]="leader.location"
+    [badge]="leader.badge"
+    [pokemonTeam]="leader.pokemonTeam"
+    [description]="leader.description"
+    [color]="leader.color"
+    (descriptionToggled)="onDescriptionToggled($event)">
+  </app-gym-leader-card>
+}
+

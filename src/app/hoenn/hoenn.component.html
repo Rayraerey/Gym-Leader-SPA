@@ -1,0 +1,17 @@
+<h2>Hoenn Gym Leadaers</h2>
+
+@for(leader of leaders(); track leader.name) {
+    <div class="card">
+        <h3> {{leader.name}}</h3>
+        <p><strong>Town:</strong>{{leader.town}}</p>
+        <p><strong>Badge:</strong>{{leader.badge}}</p>
+        <p><strong>Specialty:</strong>{{leader.specialty}}</p>
+        <p><strong>Pokemon Team:</strong></p>
+        <ul>
+            @for (pokemon of leader.pokemonTeam; track pokemon) {
+                <li>{{pokemon}}</li>
+            }
+        </ul>
+    </div>
+}
+
